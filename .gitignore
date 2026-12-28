@@ -1,0 +1,18 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.ipynb_checkpoints/
+# Generated outputs, caches and large model weights
+artifacts/
+*.h5
+*.keras
+*.npy
+*.pkl
+*.mp4
+.cache/
